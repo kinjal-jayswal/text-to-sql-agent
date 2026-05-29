@@ -1,0 +1,12 @@
+streamlit==1.32.0
+pandas==2.2.1
+plotly==5.20.0
+numpy==1.26.4
+requests==2.31.0
+openpyxl==3.1.2
+
+# Database drivers (install as needed)
+psycopg2-binary==2.9.9       # PostgreSQL
+mysql-connector-python==8.3.0 # MySQL
+pyodbc==5.1.0                 # MSSQL (also needs ODBC Driver 17)
+# cx_Oracle==8.3.0            # Oracle (uncomment if needed)
